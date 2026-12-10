@@ -1,4 +1,3 @@
-# HandwrittenNotes-KnowledgeBase
 # Handwritten Notes Knowledge Base
 
 A personal AI assistant that reads pictures of your handwritten notes, organizes them by meaning, and lets you ask questions about them—giving accurate answers with exact source citations.
