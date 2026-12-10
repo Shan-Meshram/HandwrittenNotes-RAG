@@ -1,0 +1,102 @@
+﻿id,question,answerable,relevant_notes,retrieved_top3,rank,hit@1,hit@3,rr,reference_answer,answer,faithfulness,correctness,refused_correctly,judge_reason
+q01,What 3-step formula does Carnegie suggest for handling severe anxiety about a potential worst-case scenario?,True,B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md,B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md; B01 Atomic habits_1-atomic-habits-key-notes.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md,1,1,1,1.0,"First, ask yourself what the worst possible outcome is, prepare to accept that outcome if necessary, and then calmly work to improve upon the worst.","Based on the notes provided, the 3-step formula suggested for handling worry (which includes severe anxiety about potential worst-case scenarios) is:
+
+1.  Ask yourself ""what is the worst that can possibly happen?""
+2.  Prepare to accept it if you have to.
+3.  Then calmly proceed to improve on the worst.
+
+Sources: B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md",1.0,CORRECT,,The answer matches all three steps of the reference answer.
+q02,How did Benjamin Franklin systematically evaluate and work on his personal flaws every evening?,True,B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md,B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md; B01 Atomic habits_4-habits-and-deliberate-practice.md; B07_HowToStopWorrying&StartLiving_3-gratitude-and-life-lessons.md,1,1,1,1.0,Franklin tracked 13 serious personal faults and conducted a thorough self-examination every night to eliminate those handicaps.,"Based on the notes, Benjamin Franklin discovered he had 13 serious faults (such as wasting time and stewing over trifles). He realized that unless he eliminated these handicaps, he wouldn't get very far. Consequently, he gave himself a ""severe going-over"" every night.
+
+Sources: B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md",1.0,CORRECT,,Includes 13 faults and nightly self-examination to eliminate them.
+q03,What realization led Charlie Chaplin to achieve success in his comedic acting career?,True,B07_HowToStopWorrying&StartLiving_3-gratitude-and-life-lessons.md,B07_HowToStopWorrying&StartLiving_3-gratitude-and-life-lessons.md; B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md; B01 Atomic habits_4-habits-and-deliberate-practice.md,1,1,1,1.0,"Chaplin initially tried copying a famous German comedian with no success, and only succeeded after he stopped imitating others and began acting as himself.","Based on the notes provided, there is no information explaining a specific realization that led Charlie Chaplin to achieve success. The notes only mention that ""Charlie Chaplin was imitating a popular german comedian of the day"" in the context of a lesson about not imitating others (Sam Wood's advice to young actors). The notes do not state that this imitation led to his success, nor do they describe any realization he had.
+
+Sources: B07_HowToStopWorrying&StartLiving_3-gratitude-and-life-lessons.md",1.0,INCORRECT,,"The answer claims no realization is mentioned, contradicting the reference that states Chaplin succeeded after stopping imitation and acting as himself."
+q04,What practical steps are recommended before deciding to commit to a specific line of work such as architecture?,True,B07_HowToStopWorrying&StartLiving_4-major-life-decisions-and-thoughts.md,B07_HowToStopWorrying&StartLiving_4-major-life-decisions-and-thoughts.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B01 Atomic habits_4-habits-and-deliberate-practice.md,1,1,1,1.0,"One should spend weeks or months interviewing individuals who have already spent ten, twenty, or forty years in that profession to learn about its pros and cons.","Based on the notes, the recommended practical steps before deciding to commit to a specific line of work (such as architecture) are:
+
+1.  **Spend significant time researching:** Spend weeks or even months finding out as much as possible about the occupation before devoting your life to it.
+2.  **Interview experienced professionals:** Talk to men and women who have already spent 10, 20, or 40 years in that specific occupation.
+3.  **Ask specific questions:** The notes suggest asking the following questions to those professionals:
+    *   ""If you had your life to live over, would you become an [architect] again?""
+    *   ""Do you think I have what it takes to succeed as an [architect]? Is the profession of [architecture] overcrowded?""
+    *   ""If I had average ability, how much could I hope to earn during the first 5 years?""
+    *   ""What are the advantages and disadvantages of being an [architect]?""
+    *   ""If I were your son, would you advise me to become an [architect]?""
+4.  **Challenge limiting beliefs:** Get over the mistaken belief that you are fitted for only a single occupation. The notes state that every normal person can succeed at a number of occupations and would probably fail in many others.
+
+Sources: B07_HowToStopWorrying&StartLiving_4-major-life-decisions-and-thoughts.md",1.0,CORRECT,,includes the weeks/months of interviewing long‑time professionals as the key step
+q05,What sleeping pattern combining a pre-meal nap with nighttime rest is noted to be more beneficial than eight unbroken hours of sleep?,True,B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md,B01 Atomic habits_2-notes-on-habit-formation-laws.md; B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md; B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md,3,0,1,0.333,A one-hour nap before the evening meal paired with six hours of sleep at night (totaling seven hours) is more beneficial than eight hours of continuous sleep.,"Based on the notes, the sleeping pattern noted to be more beneficial than eight hours of unbroken sleep is **an hour's nap before the evening meal plus six hours sleep at night** (for a total of seven hours).
+
+Sources: B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md",1.0,CORRECT,,Matches reference exactly
+q06,How did Ben Fortson transform his life after an injury left him paralyzed and using a wheelchair?,True,B07_HowToStopWorrying&StartLiving_3-gratitude-and-life-lessons.md,B07_HowToStopWorrying&StartLiving_3-gratitude-and-life-lessons.md; B01 Atomic habits_4-habits-and-deliberate-practice.md; B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md,1,1,1,1.0,"After moving past his initial bitterness, he began reading literature and studying public issues, ultimately giving speeches from his wheelchair and serving as Georgia's Secretary of State for 33 years.","According to the notes, Ben Fortson was 24 years old when an injury paralyzed his legs, sentencing him to a wheelchair for life. Initially, he raged, rebelled, and ruminated on his fate, but he eventually realized that his rebellion only brought him bitterness.
+
+After getting over the shock and resentment, he began to ""live in a different world"" by:
+*   Reading and developing a love for good literature.
+*   Becoming interested in politics and studying public issues.
+*   Making speeches from his wheelchair.
+*   Getting to know people, who in turn got to know him.
+
+As a result, he became and remained the Secretary of State of Georgia, serving for 33 years (1945–1979).
+
+Sources: B07_HowToStopWorrying&StartLiving_3-gratitude-and-life-lessons.md",1.0,CORRECT,,Includes all key facts from reference without contradiction
+q07,What strategies for managing physical exhaustion and facial muscle tension are outlined across the worry management notes?,True,B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md; B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md,B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md,1,1,1,1.0,"To combat fatigue and tension, one can take short 15-minute naps or rest before meals to repair energy, and practice conscious facial relaxation by repeating 'Let go... and Relax' to release tension from the eyes and face.","Based on the notes provided, the strategies for managing physical exhaustion and facial muscle tension are:
+
+**For Facial Muscle Tension:**
+*   Begin by thinking about relaxing the muscles of your eyes and face.
+*   Repeat the phrase ""Let go... Let go... let go... and Relax"" over and over.
+*   Feel the energy flowing out of your facial muscles to the center of your body.
+*   Think of yourself as free from tension.
+
+**For Physical Exhaustion (Fatigue):**
+*   **Rest as Repair:** Understand that rest is not doing nothing, but rather ""repair.""
+*   **Short Naps:** Take a 15-minute nap to forestall (prevent) fatigue.
+*   **Sleep Schedule:** An hour's nap before the evening meal plus six hours of sleep at night (totaling seven hours) is more beneficial than eight hours of unbroken sleep.
+*   **Relax While Working:** Learn to relax while you are doing your work. You can relax in odd moments, almost anywhere.
+*   **Address Emotional Causes:** Recognize that fatigue is often caused by worry, frustration, and resentment rather than just work. The solution is to ""RELAX!""
+
+Sources: B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md, B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md",1.0,CORRECT,,includes short 15‑minute naps/rest before meals and repeats the 'Let go... and Relax' phrase for facial tension
+q08,"What relationship does the equation B = f(P, E) establish regarding human actions?",True,B01 Atomic habits_1-atomic-habits-key-notes.md,B01 Atomic habits_1-atomic-habits-key-notes.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md,1,1,1,1.0,The equation states that human behavior (B) is a function of the person (P) in their environment (E).,"Based on the notes, the equation $B = f(P, E)$ establishes that **behavior is a function of the person in their environment**.
+
+Sources: B01 Atomic habits_1-atomic-habits-key-notes.md",1.0,CORRECT,,Matches reference exactly
+q09,What guideline should be followed regarding the time required to perform a new habit when first introducing it?,True,B01 Atomic habits_2-notes-on-habit-formation-laws.md,B01 Atomic habits_2-notes-on-habit-formation-laws.md; B01 Atomic habits_1-atomic-habits-key-notes.md; B01 Atomic habits_4-habits-and-deliberate-practice.md,1,1,1,1.0,"Under the 2-Minute Rule, a newly started habit should take less than two minutes to complete.","According to the notes, the **2-MIN RULE** should be followed: when you start a new habit, it should take less than 2 minutes to do.
+
+Sources: B01 Atomic habits_2-notes-on-habit-formation-laws.md",1.0,CORRECT,,Matches the reference exactly
+q10,"According to the notes, at what level of task difficulty do humans experience peak motivation?",True,B01 Atomic habits_3-habit-formation-and-motivation-notes.md,B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B01 Atomic habits_4-habits-and-deliberate-practice.md; B01 Atomic habits_1-atomic-habits-key-notes.md,1,1,1,1.0,"According to the Goldilocks Rule, humans experience peak motivation when working on tasks that are right on the edge of their current abilities—neither too hard nor too easy.","According to the notes, humans experience peak motivation when working on tasks that are **right on the edge of their current abilities**. The notes specify that this means the task is **not too hard** and **not too easy**, but **""just right.""** This concept is referred to as the **Goldilocks Rule**.
+
+Sources: B01 Atomic habits_3-habit-formation-motivation-notes.md",1.0,CORRECT,,"Matches reference exactly, includes key facts and no contradictions"
+q11,What three core questions structure a periodic integrity report for assessing personal progress?,True,B01 Atomic habits_4-habits-and-deliberate-practice.md,B01 Atomic habits_4-habits-and-deliberate-practice.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B01 Atomic habits_1-atomic-habits-key-notes.md,1,1,1,1.0,"An integrity report asks: (1) what went well, (2) what didn't go so well, and (3) what did I learn.","Based on the notes, the three core questions that structure a periodic integrity report (conducted every 6 months or year) are:
+
+1.  What went well?
+2.  What didn't go so well?
+3.  What did I learn?
+
+Sources: B01 Atomic habits_4-habits-and-deliberate-practice.md",1.0,CORRECT,,The answer lists the same three core questions as the reference.
+q12,How can temptation bundling be structured to reinforce a behavior that a person needs to perform?,True,B01 Atomic habits_1-atomic-habits-key-notes.md,B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B01 Atomic habits_2-notes-on-habit-formation-laws.md; B01 Atomic habits_1-atomic-habits-key-notes.md,3,0,1,0.333,"Temptation bundling pairs a required habit with a desired one, structuring the sequence so that completing the needed habit allows you to perform the wanted habit immediately after.","Based on the notes, temptation bundling is structured by pairing a behavior you need to perform with a behavior you want to perform. The specific structure provided is:
+
+**[HABIT I NEED], I WILL [HABIT I WANT]**
+
+The notes explain that more probable behaviors reinforce less probable behaviors, and it is the anticipation of the reward (the habit you want) that gets you to take action on the habit you need.
+
+Sources: B01 Atomic habits_2-notes-on-habit-formation-laws.md",1.0,CORRECT,,Matches reference by describing pairing needed habit with wanted habit and sequence
+q13,Why does the frequency of performing a habit matter more than the amount of time that passes?,True,B01 Atomic habits_2-notes-on-habit-formation-laws.md,B01 Atomic habits_2-notes-on-habit-formation-laws.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B01 Atomic habits_1-atomic-habits-key-notes.md,1,1,1,1.0,Habits form based on frequency rather than time because each repetition activates and reinforces the specific neural circuit associated with that habit.,"Based on the notes, habits form based on **frequency** rather than time because each time you repeat an action, you are activating a specific neural circuit associated with that habit. The notes state that ""U JUST NEED TO GET YOUR REPS IN"" and that the most effective form of learning is practice, not planning.
+
+Sources: B01 Atomic habits_2-notes-on-habit-formation-laws.md",1.0,CORRECT,,Matches reference key points and adds no contradictory info
+q14,"What formula leads to skill mastery according to the deliberate practice notes, and how should someone adjust their approach depending on whether they are winning or losing?",True,B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B01 Atomic habits_4-habits-and-deliberate-practice.md,B01 Atomic habits_4-habits-and-deliberate-practice.md; B01 Atomic habits_1-atomic-habits-key-notes.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md,1,1,1,1.0,"Mastery is achieved through the combination of habits plus deliberate practice; when winning, one should exploit current methods, and when losing, one should explore new options.","Based on the notes, the formula for skill mastery is **HABITS + DELIBERATE PRACTICE = MASTERY**.
+
+Regarding the approach based on winning or losing, the notes outline an ""EXPLORE/EXPLOIT TRADE-OFF"":
+*   If you are **winning**, you should **exploit** (keep your focus on the best solution you've found).
+*   If you are **losing**, you should **explore** (keep experimenting occasionally).
+
+Sources: B01 Atomic habits_4-habits-and-deliberate-practice.md, B01 Atomic habits_3-habit-formation-and-motivation-notes.md",1.0,CORRECT,,Matches formula and winning/losing guidance exactly
+q15,What specific asset allocation strategy does Dale Carnegie recommend for building a long-term retirement fund?,False,,B07_HowToStopWorrying&StartLiving_4-major-life-decisions-and-thoughts.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B01 Atomic habits_4-habits-and-deliberate-practice.md,,,,,,"The provided notes do not contain any information regarding Dale Carnegie's recommendations for asset allocation strategies or building a long-term retirement fund. The notes focus on career decision-making, overcoming worry, habit formation, and deliberate practice.
+
+Sources: B07_HowToStopWorrying&StartLiving_4-major-life-decisions-and-thoughts.md, B01 Atomic habits_3-habit-formation-and-motivation-notes.md, B01 Atomic habits_4-habits-and-deliberate-practice.md",,,YES,The answer explicitly states the notes lack the requested information and does not provide external content.
+q16,How many hours of deep REM sleep per night does James Clear recommend for maximizing cognitive recovery?,False,,B01 Atomic habits_2-notes-on-habit-formation-laws.md; B01 Atomic habits_4-habits-and-deliberate-practice.md; B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md,,,,,,"The provided notes do not contain information about James Clear's recommendations for the number of hours of deep REM sleep per night for maximizing cognitive recovery. The notes discuss sleep in the context of fatigue and rest (specifically in the ""How To Stop Worrying & Start Living"" section, mentioning a 15-minute nap and six hours of sleep at night), but they do not mention James Clear, deep REM sleep, or cognitive recovery.
+
+Sources: B01 Atomic habits_2-notes-on-habit-formation-laws.md, B01 Atomic habits_4-habits-and-deliberate-practice.md, B07_HowToStopWorying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md",,,YES,The answer explicitly states the notes lack the information and does not provide external details.
+q17,What specific nutritional meal plan or diet is outlined in the notes to maintain steady energy throughout the workday?,False,,B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B01 Atomic habits_2-notes-on-habit-formation-laws.md,,,,,,"The provided notes do not contain any information about a specific nutritional meal plan or diet to maintain steady energy throughout the workday. The notes focus on habits, mindset, motivation, and stress management techniques (such as relaxation, gratitude, and the Goldilocks rule), but do not address dietary recommendations.
+
+Sources: B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md, B01 Atomic habits_3-habit-formation-and-motivation-notes.md, B01 Atomic habits_2-notes-on-habit-formation-laws.md",,,YES,It explicitly states the notes lack the requested information and provides no external answer.
+q18,Which digital habit tracking applications are explicitly recommended in Atomic Habits for monitoring daily routines?,False,,B01 Atomic habits_1-atomic-habits-key-notes.md; B01 Atomic habits_3-habit-formation-and-motivation-notes.md; B01 Atomic habits_2-notes-on-habit-formation-laws.md,,,,,,"Based on the provided notes, there are no specific digital habit tracking applications explicitly recommended. The notes mention that ""A HABIT TRACKER HELP IN IT"" (Note: B01 Atomic habits_3-habit-formation-and-motivation-notes.md) and discuss using ""TECHNOLOGY"" and ""COMMITMENT DEVICES"" (Note: B01 Atomic habits_2-notes-on-habit-formation-laws.md), but they do not name any specific apps or software.
+
+Sources: B01 Atomic habits_3-habit-formation-and-motivation-notes.md, B01 Atomic habits_2-notes-on-habit-formation-laws.md",,,YES,The answer states the notes lack the information and does not provide external details.

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "q01",
+    "question": "What 3-step formula does Carnegie suggest for handling severe anxiety about a potential worst-case scenario?",
+    "reference_answer": "First, ask yourself what the worst possible outcome is, prepare to accept that outcome if necessary, and then calmly work to improve upon the worst.",
+    "relevant_notes": [
+      "B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q02",
+    "question": "How did Benjamin Franklin systematically evaluate and work on his personal flaws every evening?",
+    "reference_answer": "Franklin tracked 13 serious personal faults and conducted a thorough self-examination every night to eliminate those handicaps.",
+    "relevant_notes": [
+      "B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q03",
+    "question": "What realization led Charlie Chaplin to achieve success in his comedic acting career?",
+    "reference_answer": "Chaplin initially tried copying a famous German comedian with no success, and only succeeded after he stopped imitating others and began acting as himself.",
+    "relevant_notes": [
+      "B07_HowToStopWorrying&StartLiving_3-gratitude-and-life-lessons.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q04",
+    "question": "What practical steps are recommended before deciding to commit to a specific line of work such as architecture?",
+    "reference_answer": "One should spend weeks or months interviewing individuals who have already spent ten, twenty, or forty years in that profession to learn about its pros and cons.",
+    "relevant_notes": [
+      "B07_HowToStopWorrying&StartLiving_4-major-life-decisions-and-thoughts.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q05",
+    "question": "What sleeping pattern combining a pre-meal nap with nighttime rest is noted to be more beneficial than eight unbroken hours of sleep?",
+    "reference_answer": "A one-hour nap before the evening meal paired with six hours of sleep at night (totaling seven hours) is more beneficial than eight hours of continuous sleep.",
+    "relevant_notes": [
+      "B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q06",
+    "question": "How did Ben Fortson transform his life after an injury left him paralyzed and using a wheelchair?",
+    "reference_answer": "After moving past his initial bitterness, he began reading literature and studying public issues, ultimately giving speeches from his wheelchair and serving as Georgia's Secretary of State for 33 years.",
+    "relevant_notes": [
+      "B07_HowToStopWorrying&StartLiving_3-gratitude-and-life-lessons.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q07",
+    "question": "What strategies for managing physical exhaustion and facial muscle tension are outlined across the worry management notes?",
+    "reference_answer": "To combat fatigue and tension, one can take short 15-minute naps or rest before meals to repair energy, and practice conscious facial relaxation by repeating 'Let go... and Relax' to release tension from the eyes and face.",
+    "relevant_notes": [
+      "B07_HowToStopWorrying&StartLiving_1-B07_HowToStopWorrying&StartLiving_1.md",
+      "B07_HowToStopWorrying&StartLiving_2-notes-on-habits-and-mindset.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q08",
+    "question": "What relationship does the equation B = f(P, E) establish regarding human actions?",
+    "reference_answer": "The equation states that human behavior (B) is a function of the person (P) in their environment (E).",
+    "relevant_notes": [
+      "B01 Atomic habits_1-atomic-habits-key-notes.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q09",
+    "question": "What guideline should be followed regarding the time required to perform a new habit when first introducing it?",
+    "reference_answer": "Under the 2-Minute Rule, a newly started habit should take less than two minutes to complete.",
+    "relevant_notes": [
+      "B01 Atomic habits_2-notes-on-habit-formation-laws.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q10",
+    "question": "According to the notes, at what level of task difficulty do humans experience peak motivation?",
+    "reference_answer": "According to the Goldilocks Rule, humans experience peak motivation when working on tasks that are right on the edge of their current abilities—neither too hard nor too easy.",
+    "relevant_notes": [
+      "B01 Atomic habits_3-habit-formation-and-motivation-notes.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q11",
+    "question": "What three core questions structure a periodic integrity report for assessing personal progress?",
+    "reference_answer": "An integrity report asks: (1) what went well, (2) what didn't go so well, and (3) what did I learn.",
+    "relevant_notes": [
+      "B01 Atomic habits_4-habits-and-deliberate-practice.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q12",
+    "question": "How can temptation bundling be structured to reinforce a behavior that a person needs to perform?",
+    "reference_answer": "Temptation bundling pairs a required habit with a desired one, structuring the sequence so that completing the needed habit allows you to perform the wanted habit immediately after.",
+    "relevant_notes": [
+      "B01 Atomic habits_1-atomic-habits-key-notes.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q13",
+    "question": "Why does the frequency of performing a habit matter more than the amount of time that passes?",
+    "reference_answer": "Habits form based on frequency rather than time because each repetition activates and reinforces the specific neural circuit associated with that habit.",
+    "relevant_notes": [
+      "B01 Atomic habits_2-notes-on-habit-formation-laws.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q14",
+    "question": "What formula leads to skill mastery according to the deliberate practice notes, and how should someone adjust their approach depending on whether they are winning or losing?",
+    "reference_answer": "Mastery is achieved through the combination of habits plus deliberate practice; when winning, one should exploit current methods, and when losing, one should explore new options.",
+    "relevant_notes": [
+      "B01 Atomic habits_3-habit-formation-and-motivation-notes.md",
+      "B01 Atomic habits_4-habits-and-deliberate-practice.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q15",
+    "question": "What specific asset allocation strategy does Dale Carnegie recommend for building a long-term retirement fund?",
+    "reference_answer": null,
+    "relevant_notes": [],
+    "answerable": false
+  },
+  {
+    "id": "q16",
+    "question": "How many hours of deep REM sleep per night does James Clear recommend for maximizing cognitive recovery?",
+    "reference_answer": null,
+    "relevant_notes": [],
+    "answerable": false
+  },
+  {
+    "id": "q17",
+    "question": "What specific nutritional meal plan or diet is outlined in the notes to maintain steady energy throughout the workday?",
+    "reference_answer": null,
+    "relevant_notes": [],
+    "answerable": false
+  },
+  {
+    "id": "q18",
+    "question": "Which digital habit tracking applications are explicitly recommended in Atomic Habits for monitoring daily routines?",
+    "reference_answer": null,
+    "relevant_notes": [],
+    "answerable": false
+  }
+]
